@@ -14,38 +14,30 @@ Pitanja:
 
 3. Treba li sistem imati administratora?
 
-4. Treba li sistem imati neku opciju za apliciranje za određeni posao?
+4. Da li poslovi trebaju biti raspoređeni u grupe?
 
-5. Da li poslovi trebaju biti raspoređeni u grupe?
+5. Treba sistem sadržati određene karakteristike datih poslova?
 
-6. Treba sistem sadržati određene karakteristike datih poslova?
+6. Treba li sistem biti specificiran za određenu kompaniju (biblioteka, market) ili on mora biti iskoristiv za više kompanija?
 
-7. Treba li sistem biti specificiran za određenu kompaniju (biblioteka, market) ili on mora biti iskoristiv za više kompanija?
+7. Postoji li određeni dizajn, boje i slično koji bi željeli (font, tema)?
 
-8. Postoji li određeni dizajn, boje i slično koji bi željeli (font, tema)?
+8. Treba li postojati opcija "settings" pomoću koje se mogu mijenjati funkcionalnosti, teme i slično?
 
-9. Treba li postojati opcija "settings" pomoću koje se mogu mijenjati funkcionalnosti, teme i slično?
+9. Koje funkcionalnosti moraju postojati?
 
-10. Koje funkcionalnosti moraju postojati?
+10. Šta ovaj projekat ne smije sadržavati?
 
-11. Šta ovaj projekat ne smije sadržavati?
-
-12. Šta ovaj projekat mora sadržavati?
+11. Šta ovaj projekat mora sadržavati?
 
 HR se inače bavi slijedećim: 
 
 Employee Hiring
 Employee Development
 Employee Training
-Hiring Strategies
-Promotion Strategies
-Risk Management
-Ethical obligations of employers 
-Business Administration
-Business Management
-Recruitment Processes including Job Description, Job Posting, Selection, Interviews, Sort-listing, etc. 
 
-13. Šta od navedenog, ili nešto drugo, ovaj projekat treba pokrivati i kakve tipove reportinga želite vidjeti u ovom projektu?
+
+12. Šta od navedenog, ili nešto drugo, ovaj projekat treba pokrivati i kakve tipove reportinga želite vidjeti u ovom projektu?
 
 
 
